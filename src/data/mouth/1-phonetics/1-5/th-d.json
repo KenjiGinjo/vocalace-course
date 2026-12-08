@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-5/th-d",
+  "reviewed": true,
+  "source": {
+    "hash": "de5c5eea6f51feb7f36cef63572dbd02f13ad9c7",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ð",
+          "note": "舌尖轻贴上门牙，气流从舌尖和牙齿之间持续摩擦出来"
+        },
+        {
+          "sym": "d",
+          "note": "舌尖顶住上齿龈，气一下子爆开，没有摩擦"
+        }
+      ],
+      "words": [
+        {
+          "word": "though",
+          "ipa": "/ðoʊ/",
+          "phones": [
+            [
+              "ð",
+              1
+            ],
+            [
+              "oʊ",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "侧面看舌尖贴在门牙上，正面看舌头露出牙缝"
+        },
+        {
+          "word": "dough",
+          "ipa": "/doʊ/",
+          "phones": [
+            [
+              "d",
+              0.6
+            ],
+            [
+              "oʊ",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "侧面看舌尖顶住齿龈后爆破，正面看牙齿闭合"
+        },
+        {
+          "word": "this",
+          "ipa": "/ðɪs/",
+          "phones": [
+            [
+              "ð",
+              1
+            ],
+            [
+              "ɪ",
+              1.1
+            ],
+            [
+              "s",
+              1
+            ]
+          ],
+          "focus": 0,
+          "note": "侧面看气流从舌尖和牙齿间持续摩擦"
+        },
+        {
+          "word": "mother",
+          "ipa": "/ˈmʌðɚ/",
+          "phones": [
+            [
+              "m",
+              0.9
+            ],
+            [
+              "ʌ",
+              1.1
+            ],
+            [
+              "ð",
+              1
+            ],
+            [
+              "ɚ",
+              1.3
+            ]
+          ],
+          "focus": 2,
+          "note": "侧面看舌尖在门牙位置，正面看舌头伸出"
+        }
+      ],
+      "pairs": [
+        [
+          "though",
+          "dough"
+        ]
+      ]
+    }
+  ]
+}

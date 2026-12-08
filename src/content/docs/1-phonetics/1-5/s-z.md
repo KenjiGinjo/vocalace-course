@@ -12,6 +12,9 @@ description: "those 的词尾被听成 this 的 /s/？本课分开美式 /z/ 和
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 | | /z/ | /s/ |
 |--|-----|-----|
 | 舌头 | 舌尖靠近上齿龈，留一条窄缝 | 同一位置 |

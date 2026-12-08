@@ -1,0 +1,35 @@
+{
+  "visemes": [
+    {
+      "offsetMs": 50,
+      "visemeId": 0
+    },
+    {
+      "offsetMs": 100,
+      "visemeId": 15
+    },
+    {
+      "offsetMs": 262.5,
+      "visemeId": 6
+    },
+    {
+      "offsetMs": 350,
+      "visemeId": 19
+    },
+    {
+      "offsetMs": 425,
+      "visemeId": 6
+    },
+    {
+      "offsetMs": 650,
+      "visemeId": 0
+    }
+  ],
+  "audioDurationMs": 962.5,
+  "ipa": "/ˈsɪt̬.i/",
+  "hint": "中间的 t 轻轻弹一下",
+  "how": "拼写是 t，后面不重读，写成 /t̬/。词尾仍是 /i/。",
+  "words": [
+    "city"
+  ]
+}

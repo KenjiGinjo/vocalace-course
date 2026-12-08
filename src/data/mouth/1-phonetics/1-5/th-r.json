@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-5/th-r",
+  "reviewed": true,
+  "source": {
+    "hash": "93841826e8bbfb9609117929b18ce02deeae94e7",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "θ",
+          "note": "舌尖轻贴上齿，先挤出摩擦。下唇不要碰牙齿"
+        },
+        {
+          "sym": "r",
+          "note": "舌尖离开牙齿悬到口腔里，悬空滑进后面的元音"
+        }
+      ],
+      "words": [
+        {
+          "word": "three",
+          "ipa": "/θriː/",
+          "phones": [
+            [
+              "θ",
+              1
+            ],
+            [
+              "r",
+              0.8
+            ],
+            [
+              "iː",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "正面看舌尖贴上齿，侧面看舌尖离开悬空"
+        },
+        {
+          "word": "tree",
+          "ipa": "/triː/",
+          "phones": [
+            [
+              "t",
+              0.6
+            ],
+            [
+              "r",
+              0.8
+            ],
+            [
+              "iː",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌尖始终悬空不碰牙齿"
+        },
+        {
+          "word": "throw",
+          "ipa": "/θroʊ/",
+          "phones": [
+            [
+              "θ",
+              1
+            ],
+            [
+              "r",
+              0.8
+            ],
+            [
+              "oʊ",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "正面看舌尖先贴齿再离开，侧面看舌位变化"
+        }
+      ],
+      "pairs": [
+        [
+          "three",
+          "tree"
+        ]
+      ]
+    }
+  ]
+}

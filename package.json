@@ -6,15 +6,23 @@
   "private": true,
   "scripts": {
     "dev": "astro dev --port 10096 --host",
-    "build": "astro build",
+    "build": "bun run mouth:check && astro build",
     "deploy": "bun ./scripts/deploy.ts",
     "preview": "astro preview --port 10096 --host",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "bun test",
+    "mouth:sync-lib": "bun ./scripts/mouth/sync-lib.ts",
+    "mouth:sync-sounds": "bun ./scripts/mouth/sync-sounds.ts",
+    "mouth:plan": "bun ./scripts/mouth/plan.ts",
+    "mouth:insert": "bun ./scripts/mouth/insert.ts",
+    "mouth:check": "bun ./scripts/mouth/check.ts"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.42.6",
     "astro": "^7.2.10",
-    "sharp": "^0.35.3"
+    "sharp": "^0.35.3",
+    "vocal-tract-viz": "./src/vendor/vocal-tract-viz",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "typescript": "~5.9.0"

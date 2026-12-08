@@ -12,6 +12,9 @@ description: "three 被听成 tree 或 free？本课练 /θr/：先让舌尖在�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 | 步骤 | 动作 |
 |------|------|
 | 1. /θ/ | 舌尖轻贴上齿，先挤出摩擦。下唇不要碰牙齿 |

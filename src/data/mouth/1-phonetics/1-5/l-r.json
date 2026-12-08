@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-5/l-r",
+  "reviewed": true,
+  "source": {
+    "hash": "759c0adba75af66ee2aa595ecb742be89b968047",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "l",
+          "note": "舌尖贴上齿龈，气流从两侧绕出"
+        },
+        {
+          "sym": "r",
+          "note": "舌尖悬空不触碰，气流从中间过"
+        }
+      ],
+      "words": [
+        {
+          "word": "light",
+          "ipa": "/laɪt/",
+          "phones": [
+            [
+              "l",
+              0.9
+            ],
+            [
+              "aɪ",
+              1.4
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 0,
+          "note": "侧面观察舌尖贴齿龈位置"
+        },
+        {
+          "word": "right",
+          "ipa": "/raɪt/",
+          "phones": [
+            [
+              "r",
+              0.8
+            ],
+            [
+              "aɪ",
+              1.4
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 0,
+          "note": "侧面观察舌尖悬空不触碰"
+        },
+        {
+          "word": "lock",
+          "ipa": "/lɑːk/",
+          "phones": [
+            [
+              "l",
+              0.9
+            ],
+            [
+              "ɑː",
+              1.4
+            ],
+            [
+              "k",
+              0.6
+            ]
+          ],
+          "focus": 0,
+          "note": "侧面观察舌尖贴齿龈位置"
+        },
+        {
+          "word": "rock",
+          "ipa": "/rɑːk/",
+          "phones": [
+            [
+              "r",
+              0.8
+            ],
+            [
+              "ɑː",
+              1.4
+            ],
+            [
+              "k",
+              0.6
+            ]
+          ],
+          "focus": 0,
+          "note": "侧面观察舌尖悬空不触碰"
+        }
+      ],
+      "pairs": [
+        [
+          "light",
+          "right"
+        ],
+        [
+          "lock",
+          "rock"
+        ]
+      ]
+    }
+  ]
+}

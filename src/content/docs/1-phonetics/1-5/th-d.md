@@ -12,6 +12,9 @@ description: "this、the 被听成 dis、ze？本课练美式浊齿间音 /ð/�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 | 步骤 | 动作 |
 |------|------|
 | 舌位 | 舌尖轻贴上门牙背面，或刚露出牙缝。不要把气完全堵死 |

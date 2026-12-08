@@ -12,6 +12,9 @@ description: "pie 听起来像不送气的爆破？本课练美式词首 /p t k/
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 纸或手背放在嘴前约 5 厘米。
 
 | | 词首单独的 /p t k/ | /s/ 后面的 /p t k/ |

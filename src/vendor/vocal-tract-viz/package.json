@@ -1,0 +1,17 @@
+{
+  "name": "vocal-tract-viz",
+  "version": "0.4.0",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./vocal-tract-viz.js"
+    },
+    "./en-us": {
+      "types": "./en-us/index.d.ts",
+      "import": "./en-us.js"
+    }
+  }
+}

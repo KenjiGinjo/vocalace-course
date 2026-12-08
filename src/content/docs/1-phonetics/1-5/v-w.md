@@ -12,6 +12,9 @@ description: "very 像 wery、west 像 vest？本课分开美式 /v/ 和 /w/：/
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 **/v/**
 
 - 上门牙边缘轻轻搭在下唇内侧  

@@ -12,6 +12,9 @@ description: "chair 被听成 share，job 被读成拼音的 y？本课练美式
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 两步连在一起，中间不要停顿。
 
 | | /tʃ/ | /dʒ/ |

@@ -12,6 +12,9 @@ description: "sing 听起来像 sing-guh，或 long 收成了 n？本课分开�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 | | /n/ | /ŋ/ |
 |--|-----|-----|
 | 舌头 | 舌尖顶上齿龈，气从鼻子出 | 舌尖放下，不碰任何东西。舌根抬起，顶住软腭 |

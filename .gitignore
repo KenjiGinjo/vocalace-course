@@ -4,6 +4,7 @@ dist-icp/
 .env
 .astro/
 .DS_Store
+.cache/
 
 # Internal audio tooling + secrets (CDN / COS keys). Never publish.
 private/

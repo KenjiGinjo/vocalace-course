@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-5/ch-j",
+  "reviewed": true,
+  "source": {
+    "hash": "d412f43b42575d9de3343b20d5529c8fc1b59734",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "tʃ",
+          "note": "舌尖堵住齿龈，松开放出/ʃ/那种宽气，声带不振动。"
+        },
+        {
+          "sym": "dʒ",
+          "note": "同样堵住，松开放出浊摩擦，声带振动有麻感。"
+        }
+      ],
+      "words": [
+        {
+          "word": "cheer",
+          "ipa": "/tʃɪr/",
+          "phones": [
+            [
+              "tʃ",
+              1
+            ],
+            [
+              "ɪr",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "正面看嘴唇收圆，侧面看舌尖抵齿龈再松开。"
+        },
+        {
+          "word": "jeer",
+          "ipa": "/dʒɪr/",
+          "phones": [
+            [
+              "dʒ",
+              1
+            ],
+            [
+              "ɪr",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "正面看嘴型与cheer相同，侧面感受声带振动。"
+        },
+        {
+          "word": "watch",
+          "ipa": "/wɑːtʃ/",
+          "phones": [
+            [
+              "w",
+              0.8
+            ],
+            [
+              "ɑː",
+              1.4
+            ],
+            [
+              "tʃ",
+              1
+            ]
+          ],
+          "focus": 2,
+          "note": "注意/tʃ/在词尾，侧面看舌尖堵住再释放。"
+        },
+        {
+          "word": "age",
+          "ipa": "/eɪdʒ/",
+          "phones": [
+            [
+              "eɪ",
+              1.4
+            ],
+            [
+              "dʒ",
+              1
+            ]
+          ],
+          "focus": 1,
+          "note": "词尾/dʒ/，侧面看舌位，手摸喉结感受振动。"
+        }
+      ],
+      "pairs": [
+        [
+          "cheer",
+          "jeer"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "visemes": [
+    {
+      "offsetMs": 50,
+      "visemeId": 0
+    },
+    {
+      "offsetMs": 100,
+      "visemeId": 14
+    },
+    {
+      "offsetMs": 225,
+      "visemeId": 1
+    },
+    {
+      "offsetMs": 350,
+      "visemeId": 19
+    },
+    {
+      "offsetMs": 400,
+      "visemeId": 1
+    },
+    {
+      "offsetMs": 462.5,
+      "visemeId": 13
+    },
+    {
+      "offsetMs": 637,
+      "visemeId": 0
+    }
+  ],
+  "audioDurationMs": 950,
+  "ipa": "/ˈlæt̬.ɚ/",
+  "hint": "拼写是 t，读成轻弹",
+  "how": "little 是 /ˈlɪt̬.əl/。词库里 ladder 仍写成 /ˈlæd.ɚ/。",
+  "words": [
+    "latter"
+  ]
+}
