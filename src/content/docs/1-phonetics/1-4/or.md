@@ -12,6 +12,9 @@ description: "more、door 听起来像 maw、daw？本课练美式 /ɔːr/：嘴
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 | 部位 | 动作 |
 |------|------|
 | 嘴唇 | 向前轻收圆，像吹一小口气之前。比 /uː/ 松，开口更大 |

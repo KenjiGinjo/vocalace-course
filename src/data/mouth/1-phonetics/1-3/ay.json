@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-3/ay",
+  "reviewed": true,
+  "source": {
+    "hash": "44a9827fe207de6bad43b56cd56c764be5290b68",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "aɪ",
+          "note": "下巴大开，舌平抵下齿；滑动时下巴回抬，舌面上前；收到一半停"
+        }
+      ],
+      "words": [
+        {
+          "word": "eye",
+          "ipa": "/aɪ/",
+          "phones": [
+            [
+              "aɪ",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "正面看下巴开合幅度，侧面看舌面上抬轨迹"
+        },
+        {
+          "word": "my",
+          "ipa": "/maɪ/",
+          "phones": [
+            [
+              "m",
+              0.9
+            ],
+            [
+              "aɪ",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌从平放到前抬的滑动过程"
+        },
+        {
+          "word": "time",
+          "ipa": "/taɪm/",
+          "phones": [
+            [
+              "t",
+              0.6
+            ],
+            [
+              "aɪ",
+              1.4
+            ],
+            [
+              "m",
+              0.9
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴从大开到收窄，不要收成紧绷的 iː"
+        },
+        {
+          "word": "like",
+          "ipa": "/laɪk/",
+          "phones": [
+            [
+              "l",
+              0.9
+            ],
+            [
+              "aɪ",
+              1.4
+            ],
+            [
+              "k",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌面抬到中途停住，不顶到 iː 高度"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

@@ -12,6 +12,9 @@ description: "hair 被听成 here，或卷舌直接没了？本课练美式 /eɪ
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 两件事在同一拍里做完。
 
 | 步骤 | 动作 |

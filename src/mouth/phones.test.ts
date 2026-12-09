@@ -14,6 +14,7 @@ describe('phonesFromIpa', () => {
     expect(phonesFromIpa('/ˈskedʒuːl/').phones.map(p => p.sym)).toEqual(['s', 'k', 'e', 'dʒ', 'uː', 'ɫ'])
     expect(phonesFromIpa('/bəˈnænə/').phones.map(p => p.sym)).toEqual(['b', 'ə', 'n', 'æ', 'n', 'ə'])
     expect(phonesFromIpa('/mɔːr/').phones.map(p => p.sym)).toEqual(['m', 'ɔːr'])
+    expect(phonesFromIpa('/heɪr/').phones.map(p => p.sym)).toEqual(['h', 'er'])
     expect(phonesFromIpa('/lɔːŋ/', 'long').phones.map(p => p.sym)).toEqual(['l', 'ɑː', 'ŋ'])
   })
 

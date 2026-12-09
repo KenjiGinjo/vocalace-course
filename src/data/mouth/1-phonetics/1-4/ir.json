@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-4/ir",
+  "reviewed": true,
+  "source": {
+    "hash": "5e4dae0c39e1e710a1691fcd9fb14159b5a9f1f0",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ɪr",
+          "note": "舌头从中高位向后上滑动，舌尖不碰上腭，嘴几乎不动"
+        }
+      ],
+      "words": [
+        {
+          "word": "here",
+          "ipa": "/hɪr/",
+          "phones": [
+            [
+              "h",
+              0.8
+            ],
+            [
+              "ɪr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌头向后上滑动，正面看嘴保持微开"
+        },
+        {
+          "word": "dear",
+          "ipa": "/dɪr/",
+          "phones": [
+            [
+              "d",
+              0.6
+            ],
+            [
+              "ɪr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌尖不碰上腭，正面看嘴型不变"
+        },
+        {
+          "word": "near",
+          "ipa": "/nɪr/",
+          "phones": [
+            [
+              "n",
+              0.9
+            ],
+            [
+              "ɪr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌头弧线轨迹，正面看嘴唇位置固定"
+        },
+        {
+          "word": "fear",
+          "ipa": "/fɪr/",
+          "phones": [
+            [
+              "f",
+              1
+            ],
+            [
+              "ɪr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌头一条弧里结束，不分两段"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

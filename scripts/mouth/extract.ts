@@ -29,7 +29,8 @@ export interface PlanPayload {
   candidates: Candidate[]
 }
 
-const LINK_RE = /([a-z][a-z']*)\s*\[🔊\]\(\/audio\/words\/([a-z']+)\.mp3\)/gi
+const LINK_RE = /\*{0,2}([a-z][a-z']*)\*{0,2}\s*\[🔊\]\(\/audio\/words\/([a-z']+)\.mp3\)/gi
+const IPA_CELL = /^\/(?!audio)[^/\s]+\/$/
 
 export function lessonMdPath(slug: string) {
   return join(DOCS, `${slug}.md`)
@@ -70,10 +71,17 @@ function pairsFromLine(line: string): { word: string, ipa: string }[] {
   const out: { word: string, ipa: string }[] = []
   const cells = cellsOf(line)
   if (cells && cells.length >= 3 && !cells.every(cell => /^[-:]+$/.test(cell))) {
-    const word = wordFromCell(cells.find(cell => cell.includes('🔊')) ?? '')
-    const ipaCell = cells.find(cell => /^\/[^/\n]+\/$/.test(cell))
-    if (word && ipaCell) {
-      out.push({ word, ipa: ipaCell })
+    for (let i = 0; i < cells.length; i++) {
+      const word = wordFromCell(cells[i]!)
+      if (!word) {
+        continue
+      }
+      const ipaCell = cells.slice(i + 1).find(cell => IPA_CELL.test(cell))
+      if (ipaCell) {
+        out.push({ word, ipa: ipaCell })
+      }
+    }
+    if (out.length) {
       return out
     }
   }
@@ -82,8 +90,8 @@ function pairsFromLine(line: string): { word: string, ipa: string }[] {
   while ((match = LINK_RE.exec(line))) {
     const word = match[2]!.toLowerCase()
     const after = line.slice(match.index + match[0].length)
-    const ipa = after.match(/^\s*(\/[^/\n]+\/)/)?.[1]
-      ?? after.match(/(\/[^/\n]+\/)/)?.[1]
+    const ipa = after.match(/^\s*(\/(?!audio)[^/\s]+\/)/)?.[1]
+      ?? after.match(/(\/(?!audio)[^/\s]+\/)/)?.[1]
     if (ipa) {
       out.push({ word, ipa })
     }

@@ -12,6 +12,9 @@ description: "cup 和 about 的元音分不清轻重？本课对照美式重读 
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 嘴都是微开、不横拉。差别在力气和拍子。
 
 | | /ʌ/ | /ə/ |

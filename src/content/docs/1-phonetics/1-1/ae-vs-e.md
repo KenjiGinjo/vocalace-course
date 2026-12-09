@@ -12,6 +12,9 @@ description: "分不清 bad/bed、man/men？本课用口型对照练美式 /æ/ 
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 ### /e/（bed、men）
 
 | 部位 | 动作 |

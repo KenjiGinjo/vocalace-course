@@ -10,6 +10,9 @@ description: "about、banana 的非重读音节总读太满？本课练美式 /�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 /ə/ 要同时满足三件事：轻、短、嘴几乎不摆造型。
 
 | 部位 | 动作 |

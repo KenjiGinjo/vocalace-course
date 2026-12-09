@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-1/u-vs-uu",
+  "reviewed": true,
+  "source": {
+    "hash": "be7c1d21926247f5e52c46613684c43efc722d29",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ʊ",
+          "note": "轻微圆唇不用力，舌根偏后偏高但放松，短促快出"
+        },
+        {
+          "sym": "uː",
+          "note": "主动收圆向前聚拢，舌根尽量后推高顶，明显拉长"
+        }
+      ],
+      "words": [
+        {
+          "word": "book",
+          "ipa": "/bʊk/",
+          "phones": [
+            [
+              "b",
+              0.5
+            ],
+            [
+              "ʊ",
+              1.1
+            ],
+            [
+              "k",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇轻微圆、不用力撅"
+        },
+        {
+          "word": "food",
+          "ipa": "/fuːd/",
+          "phones": [
+            [
+              "f",
+              1
+            ],
+            [
+              "uː",
+              1.4
+            ],
+            [
+              "d",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇主动收圆向前聚拢"
+        },
+        {
+          "word": "look",
+          "ipa": "/lʊk/",
+          "phones": [
+            [
+              "l",
+              0.9
+            ],
+            [
+              "ʊ",
+              1.1
+            ],
+            [
+              "k",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇放松搭着的状态"
+        },
+        {
+          "word": "too",
+          "ipa": "/tuː/",
+          "phones": [
+            [
+              "t",
+              0.6
+            ],
+            [
+              "uː",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌根后推高顶到极限"
+        }
+      ],
+      "pairs": [
+        [
+          "book",
+          "food"
+        ],
+        [
+          "look",
+          "too"
+        ]
+      ]
+    }
+  ]
+}

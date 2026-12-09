@@ -10,6 +10,9 @@ description: "hot、father、law 嘴总撮圆？本课练美式 /ɑː/：大开�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 三个可检查动作：
 
 1. **下巴向下落**：像医生说 "Say ah"，舌头平放口腔底部  

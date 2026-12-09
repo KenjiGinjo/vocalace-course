@@ -32,6 +32,19 @@ describe('extract', () => {
     expect(got.candidates.find(c => c.word === 'long')?.phones).toEqual(['l', 'ɑː', 'ŋ'])
   })
 
+  test('对照表两列都收，加粗词名也能认', async () => {
+    const pair = await extractLesson('1-phonetics/1-1/i-vs-ih')
+    expect(pair.warnings).toEqual([])
+    expect(pair.candidates.map(c => c.word)).toEqual([
+      'see', 'sit', 'sheep', 'ship', 'tea', 'six', 'seat',
+    ])
+    const bold = await extractLesson('1-phonetics/1-1/u-vs-uu')
+    expect(bold.warnings).toEqual([])
+    expect(bold.candidates.map(c => c.word)).toEqual(['book', 'look', 'good', 'food', 'too', 'blue'])
+    const air = await extractLesson('1-phonetics/1-4/air')
+    expect(air.candidates.find(c => c.word === 'hair')?.phones).toEqual(['h', 'er'])
+  })
+
   test('resolveSlugs 前缀', () => {
     const slugs = resolveSlugs(['1-phonetics/1-5'])
     expect(slugs).toContain('1-phonetics/1-5/th-s')

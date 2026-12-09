@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-4/air",
+  "reviewed": true,
+  "source": {
+    "hash": "d9e215c50ae60375b2c576ca0ec3b68e0d55a838",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "er",
+          "note": "嘴微张向两侧拉开再略向上收，舌尖上卷悬空不碰上腭"
+        }
+      ],
+      "words": [
+        {
+          "word": "hair",
+          "ipa": "/heɪr/",
+          "phones": [
+            [
+              "h",
+              0.8
+            ],
+            [
+              "er",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴角拉开再上收，侧面看舌尖悬空卷起"
+        },
+        {
+          "word": "care",
+          "ipa": "/keɪr/",
+          "phones": [
+            [
+              "k",
+              0.6
+            ],
+            [
+              "er",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴从开到收的滑动，侧面看舌尖上卷"
+        },
+        {
+          "word": "there",
+          "ipa": "/ðeɪr/",
+          "phones": [
+            [
+              "ð",
+              1
+            ],
+            [
+              "er",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴角向上收紧，侧面看舌尖悬空位置"
+        },
+        {
+          "word": "share",
+          "ipa": "/ʃeɪr/",
+          "phones": [
+            [
+              "ʃ",
+              1
+            ],
+            [
+              "er",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴型从开到小，侧面看舌尖卷曲不触顶"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

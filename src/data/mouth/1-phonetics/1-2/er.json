@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-2/er",
+  "reviewed": true,
+  "source": {
+    "hash": "ac04bc78b90eb78aed6c3e1b976ed2fea18de1e8",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ɝː",
+          "note": "舌尖上翘不落地，张嘴那刻已经卷"
+        }
+      ],
+      "words": [
+        {
+          "word": "bird",
+          "ipa": "/bɝːd/",
+          "phones": [
+            [
+              "b",
+              0.5
+            ],
+            [
+              "ɝː",
+              1.4
+            ],
+            [
+              "d",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌尖上翘朝向上颚中部"
+        },
+        {
+          "word": "her",
+          "ipa": "/hɝː/",
+          "phones": [
+            [
+              "h",
+              0.8
+            ],
+            [
+              "ɝː",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇微开略收，不噘出"
+        },
+        {
+          "word": "turn",
+          "ipa": "/tɝːn/",
+          "phones": [
+            [
+              "t",
+              0.6
+            ],
+            [
+              "ɝː",
+              1.4
+            ],
+            [
+              "n",
+              0.9
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌尖不碰齿龈也不碰上腭"
+        },
+        {
+          "word": "word",
+          "ipa": "/wɝːd/",
+          "phones": [
+            [
+              "w",
+              0.8
+            ],
+            [
+              "ɝː",
+              1.4
+            ],
+            [
+              "d",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看下巴只动一次"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

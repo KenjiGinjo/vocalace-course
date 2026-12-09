@@ -12,6 +12,9 @@ description: "water、city 中间的 t 被咬成爆破？本课练美式闪音 /
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 两条都要满足，才会闪：
 
 1. t 在两个元音之间。/r/ 后面接元音，也算。*bottle* 这种词尾的 l 也算。

@@ -12,6 +12,9 @@ description: "mother、teacher 的词尾读得又重又硬？本课练美式弱�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 /ɚ/ 和 /ɝː/ 舌头方向一样，差在位置和时长。
 
 | | /ɝː/ | /ɚ/ |

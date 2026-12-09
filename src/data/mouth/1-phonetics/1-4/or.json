@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-4/or",
+  "reviewed": true,
+  "source": {
+    "hash": "0a8d7f1dff5563e0275ceacfee091b54815f0037",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ɔːr",
+          "note": "嘴唇向前轻收圆，舌中后部隆起，r 从头到尾都在"
+        }
+      ],
+      "words": [
+        {
+          "word": "lore",
+          "ipa": "/lɔːr/",
+          "phones": [
+            [
+              "l",
+              0.9
+            ],
+            [
+              "ɔːr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇收圆程度，侧面看舌中后部隆起"
+        },
+        {
+          "word": "pour",
+          "ipa": "/pɔːr/",
+          "phones": [
+            [
+              "p",
+              0.6
+            ],
+            [
+              "ɔːr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇收圆，侧面看舌尖不贴上腭悬在口腔"
+        },
+        {
+          "word": "court",
+          "ipa": "/kɔːrt/",
+          "phones": [
+            [
+              "k",
+              0.6
+            ],
+            [
+              "ɔːr",
+              1.4
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌中后部向后隆起，r 从头到尾都在"
+        },
+        {
+          "word": "horse",
+          "ipa": "/hɔːrs/",
+          "phones": [
+            [
+              "h",
+              0.8
+            ],
+            [
+              "ɔːr",
+              1.4
+            ],
+            [
+              "s",
+              1
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇收圆，下巴半张比 /ɑː/ 收一点"
+        }
+      ],
+      "pairs": [
+        [
+          "lore",
+          "pour"
+        ],
+        [
+          "court",
+          "horse"
+        ]
+      ]
+    }
+  ]
+}

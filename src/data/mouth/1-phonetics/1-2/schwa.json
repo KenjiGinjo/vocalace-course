@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-2/schwa",
+  "reviewed": true,
+  "source": {
+    "hash": "3a76f24fcf68cb8e36dc9c7f775378b35098b9ec",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ə",
+          "note": "嘴微开，舌平放中间，轻短"
+        }
+      ],
+      "words": [
+        {
+          "word": "about",
+          "ipa": "/əˈbaʊt/",
+          "phones": [
+            [
+              "ə",
+              1
+            ],
+            [
+              "b",
+              0.5
+            ],
+            [
+              "aʊ",
+              1.4
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 0,
+          "note": "front: 嘴微开不圆不横"
+        },
+        {
+          "word": "ago",
+          "ipa": "/əˈɡoʊ/",
+          "phones": [
+            [
+              "ə",
+              1
+            ],
+            [
+              "ɡ",
+              0.6
+            ],
+            [
+              "oʊ",
+              1.4
+            ]
+          ],
+          "focus": 0,
+          "note": "front: 嘴微开不圆不横"
+        },
+        {
+          "word": "banana",
+          "ipa": "/bəˈnænə/",
+          "phones": [
+            [
+              "b",
+              0.5
+            ],
+            [
+              "ə",
+              1
+            ],
+            [
+              "n",
+              0.9
+            ],
+            [
+              "æ",
+              1.1
+            ],
+            [
+              "n",
+              0.9
+            ],
+            [
+              "ə",
+              1
+            ]
+          ],
+          "focus": 1,
+          "note": "side: 舌平放，不前伸不后缩"
+        },
+        {
+          "word": "support",
+          "ipa": "/səˈpɔːrt/",
+          "phones": [
+            [
+              "s",
+              1
+            ],
+            [
+              "ə",
+              1
+            ],
+            [
+              "p",
+              0.6
+            ],
+            [
+              "ɔːr",
+              1.4
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "side: 舌平放口腔中间"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

@@ -10,6 +10,9 @@ description: "book、look 被读成 boo-k？本课练美式 /ʊ/ 与 /uː/：松
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 ### /ʊ/（book, look, good）——松、短、微圆
 
 | 特征 | 动作 |

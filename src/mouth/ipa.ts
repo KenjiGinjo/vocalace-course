@@ -3,7 +3,7 @@
 // + app/web/src/lib/phonetics-data.ts stripIpaSlashes / normalizePracticeIpa
 import { hasSound } from 'vocal-tract-viz/en-us'
 
-const MULTI = ['ɝː', 'eɪ', 'aɪ', 'ɔɪ', 'aʊ', 'oʊ', 'iː', 'uː', 'ɑː', 'ɔː', 'tʃ', 'dʒ', 't̬']
+const MULTI = ['ɝː', 'eɪr', 'eɪ', 'aɪ', 'ɔɪ', 'aʊ', 'oʊ', 'iː', 'uː', 'ɑː', 'ɔː', 'tʃ', 'dʒ', 't̬']
 const R_VOWELS = new Set(['ɑːr', 'ɔːr', 'ɪr', 'er', 'ʊr'])
 
 const PRACTICE_IPA_ALIAS: Record<string, string> = {
@@ -17,6 +17,7 @@ const PRACTICE_IPA_ALIAS: Record<string, string> = {
   l̩: 'l',
   m̩: 'm',
   n̩: 'n',
+  eɪr: 'er',
 }
 
 export function stripIpaSlashes(ipa: string) {

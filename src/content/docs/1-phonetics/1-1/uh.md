@@ -10,6 +10,9 @@ description: "cup、but、love 总发成「卡普」？本课练美式重读短�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 /ʌ/ 是重读短元音——「用力说的短促小『啊』」：
 
 | 动作 | 要求 |

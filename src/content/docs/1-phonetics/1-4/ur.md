@@ -12,6 +12,9 @@ description: "sure 听起来像 shoe，或嘴唇没圆？本课练美式 /ʊr/�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 两步连成一个动作，中间不停。
 
 **先 /ʊ/，不要收成 /uː/**

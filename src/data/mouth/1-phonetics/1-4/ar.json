@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-4/ar",
+  "reviewed": true,
+  "source": {
+    "hash": "644df891ed1f5c1bceab75c9d8b55399623a2e25",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ɑːr",
+          "note": "下巴打开，舌身放低；舌尖微微上翘不碰上腭，振动持续到尾"
+        }
+      ],
+      "words": [
+        {
+          "word": "car",
+          "ipa": "/kɑːr/",
+          "phones": [
+            [
+              "k",
+              0.6
+            ],
+            [
+              "ɑːr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇放松不收圆，侧面看舌尖上翘不碰齿龈"
+        },
+        {
+          "word": "far",
+          "ipa": "/fɑːr/",
+          "phones": [
+            [
+              "f",
+              1
+            ],
+            [
+              "ɑːr",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌身放低后舌尖微翘，正面看嘴型保持打开"
+        },
+        {
+          "word": "star",
+          "ipa": "/stɑːr/",
+          "phones": [
+            [
+              "s",
+              1
+            ],
+            [
+              "t",
+              0.6
+            ],
+            [
+              "ɑːr",
+              1.4
+            ]
+          ],
+          "focus": 2,
+          "note": "侧面看舌尖从 t 位降低再上翘，正面看下巴打开"
+        },
+        {
+          "word": "hard",
+          "ipa": "/hɑːrd/",
+          "phones": [
+            [
+              "h",
+              0.8
+            ],
+            [
+              "ɑːr",
+              1.4
+            ],
+            [
+              "d",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌尖上翘后直接上抬发 d，振动不断"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

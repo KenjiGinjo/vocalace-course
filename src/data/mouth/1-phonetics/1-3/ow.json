@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "lesson": "1-phonetics/1-3/ow",
+  "reviewed": true,
+  "source": {
+    "hash": "429c0b21d80b28db1541efd427ae1fd66faeb17a",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "oʊ",
+          "note": "嘴唇向前圆拢后嘴角向里收，从大圆变小圆"
+        }
+      ],
+      "words": [
+        {
+          "word": "go",
+          "ipa": "/ɡoʊ/",
+          "phones": [
+            [
+              "ɡ",
+              0.6
+            ],
+            [
+              "oʊ",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇从大圆收成小圆"
+        },
+        {
+          "word": "home",
+          "ipa": "/hoʊm/",
+          "phones": [
+            [
+              "h",
+              0.8
+            ],
+            [
+              "oʊ",
+              1.4
+            ],
+            [
+              "m",
+              0.9
+            ]
+          ],
+          "focus": 1,
+          "note": "侧面看舌根在收尾时略抬"
+        },
+        {
+          "word": "show",
+          "ipa": "/ʃoʊ/",
+          "phones": [
+            [
+              "ʃ",
+              1
+            ],
+            [
+              "oʊ",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇圆拢后不要多送气"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

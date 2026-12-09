@@ -12,6 +12,9 @@ description: "day、name 听起来又平又短？本课练美式双元音 /eɪ/�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 /eɪ/ 是一段路程，不是两个音拼起来。
 
 | 阶段 | 动作 |

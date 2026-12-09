@@ -12,6 +12,9 @@ description: "分不清 seat/sit、sheep/ship？本课练美式 /iː/ 与 /ɪ/�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 ### /iː/——绷紧 + 舌尖抵下齿
 
 | 要点 | 动作 |

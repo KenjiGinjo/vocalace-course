@@ -10,6 +10,9 @@ description: "分不清 cat/cot、hat/hot？本课拆开美式 /æ/ 与 /ɑː/ �
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 ### /æ/（cat, hat, bad）
 
 | 要素 | 说明 |

@@ -12,6 +12,9 @@ description: "now 听起来像 no、house 像 hose？本课练美式 /aʊ/：从
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 两步都要做，而且在同一个音节里完成，中间不停。
 
 **起点 /a/**
