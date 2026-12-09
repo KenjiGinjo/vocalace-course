@@ -12,6 +12,9 @@ description: "think 像 sink，this 像 dis？舌尖要碰到上门齿。清 th 
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 舌尖轻触上门齿后面。有气流、声带不振，是 /θ/。声带振，是 /ð/。舌尖停在齿龈上，就会变成 /s/、/z/ 或 /d/。
 
 | 词 | 音 | 换成别的音时像 |

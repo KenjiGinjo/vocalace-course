@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "lesson": "10-fluency/10-2/er",
+  "reviewed": false,
+  "source": {
+    "hash": "26df5203ed4dcf1de3cb80d81fbe37861d7afb1b",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "ɝː",
+          "note": "舌身后缩，舌尖悬空，嘴唇不必收圆"
+        }
+      ],
+      "words": [
+        {
+          "word": "bird",
+          "ipa": "/bɝːd/",
+          "phones": [
+            [
+              "b",
+              0.5
+            ],
+            [
+              "ɝː",
+              1.4
+            ],
+            [
+              "d",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇不收圆，侧面看舌身后缩、舌尖悬空"
+        },
+        {
+          "word": "work",
+          "ipa": "/wɝːk/",
+          "phones": [
+            [
+              "w",
+              0.8
+            ],
+            [
+              "ɝː",
+              1.4
+            ],
+            [
+              "k",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇不圆，侧面看舌身后缩，别先发 /w/ 再补音"
+        },
+        {
+          "word": "her",
+          "ipa": "/hɝː/",
+          "phones": [
+            [
+              "h",
+              0.8
+            ],
+            [
+              "ɝː",
+              1.4
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴唇放松，侧面看舌身后缩，一拍到底"
+        }
+      ],
+      "pairs": [
+        [
+          "bird",
+          "work"
+        ],
+        [
+          "work",
+          "her"
+        ]
+      ]
+    }
+  ]
+}

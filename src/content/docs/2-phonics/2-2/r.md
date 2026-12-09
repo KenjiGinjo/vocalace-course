@@ -12,6 +12,9 @@ description: "right、really、from、great 的 r 碰到了牙齿，或发成了
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 发 /r/ 之前舌尖先悬住，不碰齿龈、牙齿、上腭。嘴唇可以轻轻收一点。全程不应有碰的感觉，也不应有擦音。
 
 后面如果是 /l/，才换成舌尖贴上去。*really* 就是先悬空，再贴住。

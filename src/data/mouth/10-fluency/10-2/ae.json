@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "lesson": "10-fluency/10-2/ae",
+  "reviewed": false,
+  "source": {
+    "hash": "f36c76b006d38d4c27012663cceea96551c1e272",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "æ",
+          "note": "嘴角向两侧，下巴比 bed 更低，嘴更开"
+        },
+        {
+          "sym": "e",
+          "note": "嘴不要开大，开得小"
+        }
+      ],
+      "words": [
+        {
+          "word": "bad",
+          "ipa": "/bæd/",
+          "phones": [
+            [
+              "b",
+              0.5
+            ],
+            [
+              "æ",
+              1.1
+            ],
+            [
+              "d",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴角向两侧、嘴开大；侧面看舌位低"
+        },
+        {
+          "word": "bed",
+          "ipa": "/bɛd/",
+          "phones": [
+            [
+              "b",
+              0.5
+            ],
+            [
+              "e",
+              1.1
+            ],
+            [
+              "d",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "正面看嘴开得小；侧面看舌位较高"
+        },
+        {
+          "word": "cat",
+          "ipa": "/kæt/",
+          "phones": [
+            [
+              "k",
+              0.6
+            ],
+            [
+              "æ",
+              1.1
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 1,
+          "note": "和 bad 同一个元音，正面看嘴开大"
+        }
+      ],
+      "pairs": [
+        [
+          "bad",
+          "bed"
+        ]
+      ]
+    }
+  ]
+}

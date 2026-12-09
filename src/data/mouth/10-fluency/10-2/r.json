@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "lesson": "10-fluency/10-2/r",
+  "reviewed": false,
+  "source": {
+    "hash": "5c0672a25ebb534e140ed7c81cd73c094e88c98d",
+    "model": "claude-sonnet-4-6",
+    "prompt": "v1"
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "sounds": [
+        {
+          "sym": "l",
+          "note": "舌尖贴上齿龈，气流从两侧出来"
+        },
+        {
+          "sym": "r",
+          "note": "舌尖悬空，舌身后缩，嘴唇轻轻收一点，不要摩擦"
+        }
+      ],
+      "words": [
+        {
+          "word": "light",
+          "ipa": "/laɪt/",
+          "phones": [
+            [
+              "l",
+              0.9
+            ],
+            [
+              "aɪ",
+              1.4
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 0,
+          "note": "正面看舌尖贴住齿龈，嘴唇放松；侧面看舌尖上抬贴住"
+        },
+        {
+          "word": "right",
+          "ipa": "/raɪt/",
+          "phones": [
+            [
+              "r",
+              0.8
+            ],
+            [
+              "aɪ",
+              1.4
+            ],
+            [
+              "t",
+              0.6
+            ]
+          ],
+          "focus": 0,
+          "note": "正面看嘴唇轻收；侧面看舌尖悬空、舌身后缩"
+        }
+      ],
+      "pairs": [
+        [
+          "light",
+          "right"
+        ]
+      ]
+    }
+  ]
+}

@@ -12,6 +12,9 @@ description: "cat、have、happy 的元音老是缩掉？本课用 /æ/ 串起�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 重读的 /æ/ 做两件事：嘴角拉开，下巴比 *bed* 的 /ɛ/ 再低一截。手指放在下颌上，读 *bad* 时应比读 *bed* 落得更低。
 
 重音在第一拍的词，/æ/ 就在那一拍，不要收成 /ə/。*happy*、*family* 先把第一拍读清楚，再接后面。

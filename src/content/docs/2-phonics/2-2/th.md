@@ -12,6 +12,9 @@ description: "think、this、they、mother 的 th 糊成一个音？本课把高
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 位置一样，喉咙分开。
 
 | | 清 /θ/ | 浊 /ð/ |

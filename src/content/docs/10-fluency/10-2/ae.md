@@ -12,6 +12,9 @@ description: "bad 听起来像 bed？这课只查 /æ/：嘴角拉开、下巴�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 先说 *bed*，嘴不要开大。再说 *bad*，嘴角向两侧，下巴比 *bed* 更低。两个词中间停一下。
 
 | 词 | 音 | 自查 |

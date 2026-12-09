@@ -12,6 +12,9 @@ description: "very 像 wery？/v/ 是下唇碰上门齿，/w/ 是双唇收圆、
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 | 词 | 音 | 下唇 |
 |----|----|------|
 | west | /wɛst/ | 不碰牙，双唇收圆 |

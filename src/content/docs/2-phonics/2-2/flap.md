@@ -12,6 +12,9 @@ description: "water、city、little 中间的 t 还在爆破？本课把一批�
 
 ## 口型
 
+<div class="vt" data-vt="main">
+</div>
+
 舌尖抬到上齿龈，点一下就离开。不要积气。手背离嘴约 5 厘米，不应感到气。
 
 *little*、*bottle* 弹完直接收到 l，不要再加一个 /ə/，变成「特尔」。
