@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'astro/config'
 import starlight from '@astrojs/starlight'
+import { appLinkIntegration } from './scripts/remark-app-link.mjs'
 
 const chinaHost = 'course.vocalace.com.cn'
 
@@ -97,14 +98,18 @@ const appOrigin = new URL(site).hostname === chinaHost
   ? 'https://www.vocalace.com.cn/'
   : 'https://www.vocalace.com/'
 
+const SITE_DESCRIPTION
+  = '面向中文母语者的美式英语课程：一课一个点，专攻高频错音与美式语流。语音课用正面唇形和侧面声道两幅口型动画示范；听力课练缩略、闪音和英美差异听辨。'
+
 export default defineConfig({
   site,
   outDir: process.env.OUT_DIR || './dist',
   integrations: [
     chinaPublic(site),
+    appLinkIntegration(appOrigin),
     starlight({
       title: 'Vocalace',
-      description: '面向中文母语者的美式英语课程：专攻高频错音与美式语流（弱化、连读、闪音、重音、美式用词），一课只练一个点，示范跟读后录音对照。目标是别人听得懂，开口有底气。',
+      description: SITE_DESCRIPTION,
       defaultLocale: 'root',
       locales: {
         root: {
@@ -190,10 +195,27 @@ export default defineConfig({
                 name: 'Vocalace Course',
                 url: `${site}/`,
                 inLanguage: 'zh-CN',
-                description:
-                  '面向中文母语者的美式英语课程：一课一个点，专攻高频错音与美式语流。',
+                description: SITE_DESCRIPTION,
+                about: [
+                  {
+                    '@type': 'Thing',
+                    name: '美式英语口型动画',
+                    description: '正面唇形 SVG 与侧面声道模型共用一条时间轴，随示范音频播放单音或整词。',
+                  },
+                  {
+                    '@type': 'Thing',
+                    name: '美式英语听辨',
+                    description: '缩略、闪音、连读与英美差异听辨；开口仍用通用美语，不跟读英式。',
+                  },
+                ],
                 publisher: { '@id': `${site}/#organization` },
                 creator: { '@id': `${site}/#kenji` },
+                hasPart: {
+                  '@type': 'WebPage',
+                  '@id': `${site}/appendix/mouth/`,
+                  name: '课里的口型动画是怎么做的',
+                  url: `${site}/appendix/mouth/`,
+                },
                 isPartOf: {
                   '@type': 'WebApplication',
                   name: 'Vocalace',
@@ -633,6 +655,7 @@ export default defineConfig({
             { label: 'A · 建议学习顺序', slug: 'appendix/a-order' },
             { label: 'B · 短视频选题对齐', slug: 'appendix/b-topics' },
             { label: 'C · 每课最小交付物', slug: 'appendix/c-checklist' },
+            { label: '口型动画说明', slug: 'appendix/mouth' },
           ],
         },
       ],

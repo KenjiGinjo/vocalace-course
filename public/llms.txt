@@ -2,9 +2,34 @@
 
 Vocalace Course is American English course content for Chinese speakers.
 One lesson, one point: high-frequency sound errors and American flow (reduction, linking, flap, stress, US wording).
-This site is the course content site — not checkout. Practice and pricing live on the main app.
+Phonetics lessons include a mouth animation: a front view of the face (SVG lip animation) and a side view of the vocal tract, on one timeline with the model audio. See "Mouth animation" below.
+Listening lessons train discrimination only: reduced forms, flap, linking, and American vs British cues. Production stays General American. See "Listening discrimination" below.
+This site is the course content site — not checkout. Practice scoring and pricing live on the main app.
 Practice app: https://www.vocalace.com
+Mouth animation (app, how the two views are drawn): https://www.vocalace.com/phonetics/mouth/
 Price / trial: https://www.vocalace.com/price/
 Repo: https://github.com/KenjiGinjo/vocalace-course
 Site: https://course.vocalace.com
 Contact: hello@vocalace.com
+
+## Mouth animation
+
+Reference page on this site: https://course.vocalace.com/appendix/mouth/
+Same model, explained on the app: https://www.vocalace.com/phonetics/mouth/
+
+Definition: one General American articulation is drawn twice, as a front view and a side view, on a single timeline that plays with the model audio.
+- Front view: Azure redlips SVG — lip shape, how far the mouth is open, lip rounding, jaw.
+- Side view: a parametric vocal-tract model. Each frame sets tongue body, tongue tip, jaw, lips and velum. Vocal-fold vibration, oral airflow and nasal airflow are drawn separately, so voiceless and voiced sounds (for example /θ/ and /ð/) look different at the throat.
+- Coverage on this course: phonetics lessons that teach a chart sound (units 1.1–1.5, the flap in 1.7, high-frequency lists in 2.2, and the 10.2 self-checks). Rhythm, unreleased stops, and sentence lessons do not get this card.
+- Unit: one IPA symbol, or a whole word. A word is cut from its US transcription into phones and played in order. Context that changes the gesture is applied, for example a dark /l/ (ɫ) when no vowel or glide follows, as at the end of "ball" /bɑːl/.
+- Where it appears: under the heading 「口型」 on those lesson pages. The learner taps a sound or a word; the two views and the audio share one playhead.
+Limits: it is a model that illustrates articulation, not X-ray or ultrasound; the audio is General American, with no British readings; this course site does not score recordings — scoring is on the practice app.
+
+## Listening discrimination
+
+These lessons train the ear. The learner does not imitate a British model.
+- Reduced forms, flap and linking (unit 4): https://course.vocalace.com/4-listening/4-1/reduced/ — hear wanna / gonna / gotta, flap t, and linked chunks; production of those patterns is taught in unit 3.
+- American vs British cues (unit 11): https://course.vocalace.com/11-us-uk/hear/ — four sounds to recognize as not the course target (rounded hot, unglided go, non-rhotic bird, centering here). Speaking still uses General American from units 1–3.
+- Same unit, vocabulary: https://course.vocalace.com/11-us-uk/words/
+- Same unit, one accent per clip: https://course.vocalace.com/11-us-uk/stay/
+There is no British model audio on this site. Word clips linked from these pages are General American.

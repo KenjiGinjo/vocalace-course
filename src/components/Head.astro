@@ -1,14 +1,98 @@
 ---
 /**
  * Extends Starlight Head: per-page twitter:title matching og:title.
+ * Appendix mouth page also gets TechArticle + FAQ JSON-LD (mirrors the app /phonetics/mouth/).
  */
 import Default from '@astrojs/starlight/components/Head.astro'
 
-const { entry } = Astro.locals.starlightRoute
+const { entry, id, slug } = Astro.locals.starlightRoute
+const pageId = id.replace(/\.(md|mdx)$/, '')
+const isMouth = pageId === 'appendix/mouth' || slug === 'appendix/mouth'
+const origin = Astro.site?.origin ?? ''
+const mouthUrl = `${origin}/appendix/mouth/`
+const mouthJsonLd = isMouth
+  ? JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebPage',
+          '@id': `${mouthUrl}#webpage`,
+          name: entry.data.title,
+          description: entry.data.description,
+          url: mouthUrl,
+          inLanguage: 'zh-CN',
+          isPartOf: { '@id': `${origin}/#website` },
+          mainEntity: { '@id': `${mouthUrl}#article` },
+        },
+        {
+          '@type': 'TechArticle',
+          '@id': `${mouthUrl}#article`,
+          headline: entry.data.title,
+          name: entry.data.title,
+          description: entry.data.description,
+          url: mouthUrl,
+          inLanguage: 'zh-CN',
+          about: ['General American 美式英语发音', '发音器官示意动画', 'IPA 音标'],
+          isPartOf: { '@id': `${mouthUrl}#webpage` },
+          author: { '@id': `${origin}/#kenji` },
+          publisher: { '@id': `${origin}/#organization` },
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${mouthUrl}#faq`,
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: '正面图和侧面图各看什么？',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: '正面图看嘴：唇形、张口幅度、圆唇和下颌，是和示范音频一起合成的唇形 SVG。侧面图看嘴里：舌体、舌尖、下颌、双唇、软腭、声带振动，以及口腔和鼻腔的气流。两幅图是同一个动作在同一条时间轴上的两个角度。',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: '哪些课有口型动画？',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: '第 1 章语音（单元音、弱读和卷舌、双元音、元音加 r、辅音、闪音）、第 2.2 课高频词、第 10.2 课自查。节奏、失爆和第 3 章以后的句子课没有这张卡。点开一课滚到「口型」即可播放。',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: '清音和浊音在动画里怎么区分？',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: '声带振动在侧面图里单独画。/θ/ 和 /ð/ 的舌位和嘴型一样，差别在声带，所以两个音在颈部看上去不同。',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: '整个单词的动画是怎么拼出来的？',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: '先把这个词的美式音标切成音素，再按顺序逐个播放。后面没有元音或半元音时，/l/ 画成暗 L，例如 ball；元音前仍是明 L，例如 leg。',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: '看动画能代替跟读打分吗？',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: '不能。这个课程站只示范。分数来自练习应用 Vocalace 对录音的评估，口型不打分。',
+              },
+            },
+          ],
+        },
+      ],
+    })
+  : ''
 ---
 
 <Default><slot /></Default>
 <meta name="twitter:title" content={entry.data.title} />
+{mouthJsonLd && (
+  <script type="application/ld+json" set:html={mouthJsonLd} />
+)}
 <script>
   import '../scripts/mouth/index.ts'
 </script>
